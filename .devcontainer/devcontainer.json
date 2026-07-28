@@ -1,0 +1,12 @@
+{
+  "name": "Trade Master Flutter",
+  "image": "mcr.microsoft.com/devcontainers/flutter:latest",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "Dart-Code.flutter",
+        "Dart-Code.dart-code"
+      ]
+    }
+  }
+}
