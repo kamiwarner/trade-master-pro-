@@ -1,6 +1,6 @@
 {
   "name": "Trade Master Flutter",
-  "image": "mcr.microsoft.com/devcontainers/flutter:latest",
+  "image": "ghcr.io/cirruslabs/flutter:stable",
   "customizations": {
     "vscode": {
       "extensions": [
